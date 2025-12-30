@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- MOBILE FRIENDLY -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Mahi 💖</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURTAIN EFFECT -->
+<div class="curtain left-curtain"></div>
+<div class="curtain right-curtain"></div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="Screenrecorder-2025-12-25-23-21-38-198.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- NAVBAR -->
+<div id="navbar">
+    <span id="logo">💙 Mahi</span>
+    <a href="home.html">Home</a>
+    <a href="videos.html">Videos</a>
+    <a href="notes.html">Notes</a>
+    <button id="musicBtn">▶ Music</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="hero">
+
+    <h1 class="fade-in glowing-text">Hey Mahi 🌸</h1>
+
+    <p class="typewriter">
+        Chill karo and mast website bnana sekho🤍
+    </p>
+
+    <p class="slide-in soft-text">
+        Jo topics samjh aye whi dekhna and na aye samjh too nhi dekhna
+    </p>
+
+    <p class="slide-in soft-text delay1">
+        Agar kabhi lage ki thak gayi 
+        ya mind thoda heavy hai…  
+        too website ki maa behen mat karna please 
+        tab sirf rest karna tu aur aaram se banana 
+        Because kisi ne kaha hai creativity is not consistency its one single effort that make you happy when you're relaxed 🤍
+    </p>
+
+    <p class="slide-in soft-text delay2">
+        Aur Main kahin nahi ja raha,  
+        Abhi yahin hoon —  
+        tere liye, tere saath 🤍
+    </p>
+
+</div>
+
+<!-- REAL FALLING HEARTS -->
+<div class="heart-container">
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+</div>
+
+<!-- FOOTER -->
+<footer style="text-align:center; padding:20px; font-size:14px; opacity:0.7;">
+    Made with care, patience, and respect — Manik 💙
+</footer>
+
+<!-- SCRIPT -->
+<script>
+    // Music Play/Pause
+    const musicBtn = document.getElementById('musicBtn');
+    const bgMusic = document.getElementById('bgMusic');
+
+    musicBtn.addEventListener('click', () => {
+        if(bgMusic.paused) {
+            bgMusic.play();
+            musicBtn.textContent = "⏸ Pause";
+        } else {
+            bgMusic.pause();
+            musicBtn.textContent = "▶ Music";
+        }
+    });
+
+    // Create multiple hearts dynamically
+    const heartContainer = document.querySelector('.heart-container');
+
+    for(let i = 0; i < 30; i++){
+        const heart = document.createElement('span');
+        heart.classList.add('heart');
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+        heart.style.fontSize = (10 + Math.random() * 20) + 'px';
+        heartContainer.appendChild(heart);
+    }
+</script>
+
+</body>
+</html>
